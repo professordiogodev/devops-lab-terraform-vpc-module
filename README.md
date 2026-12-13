@@ -31,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=10dbaba6" width="300" alt="One module called three times to make three networks"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=45bda4ae" width="300" alt="One module called three times to make three networks"></p>
 
 Dev and staging were built by copying the same folder, and the copies drifted: one has a typo in a route, the other is missing a subnet. This afternoon the new QA team wants a third network. The goal: nobody makes a third copy. You also find out, with your own eyes, why `count` is dangerous here.
 
